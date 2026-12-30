@@ -1,0 +1,50 @@
+================================================================================
+                    DREAM CAR STORE - PROJECT SUBMISSION
+================================================================================
+College       : C. B. Patel Computer College, Surat
+Affiliation   : Veer Narmad South Gujarat University (VNSGU)
+Degree        : Bachelor of Computer Applications [B.C.A] (Academic Year 2026-2027)
+Project Guide : Prof. Mulik Sir
+Submitted By  : 1) Rana Aditya
+                2) Mumbaiwala Madhav
+                3) Tanawala Harshil
+Project Title : Dream Car Store (Automobile Showroom & Management System)
+================================================================================
+
+HOW TO RUN AND EVALUATE:
+------------------------
+1. Simply double-click "START_WEBSITE.bat".
+2. It will automatically start the servers and open TWO separate browser tabs:
+   - TAB 1: Customer Showroom Portal -> http://localhost:5174
+   - TAB 2: Admin Management Portal  -> http://localhost:5173
+
+PORTAL HIGHLIGHTS:
+------------------
+1. CUSTOMER SHOWROOM PORTAL (http://localhost:5174)
+   - Clean, minimal, and fast user interface.
+   - 6 Studio car models with specifications and pricing.
+   - Search & dynamic price filtering.
+   - Add to Cart, Modern 2-Column Cart with [- 1 +] Stepper, and UPI/Cash Checkout.
+   - Customer Order History & Delivery tracking.
+
+2. ADMIN DASHBOARD PORTAL (http://localhost:5173)
+   - Vehicle Inventory Management (Add new cars, image uploads, price update).
+   - Order Management (Track live customer bookings, locations, and payment modes).
+   - Manage Users (Audited customer list with sequential No. 1, 2, 3... index count).
+
+DOCUMENTATION FILES AVAILABLE IN THIS FOLDER:
+---------------------------------------------
+1. "Dream_Car_Store_Project_Report.pdf"
+   - Complete 15-page academic project report with College Logo, Preface,
+     Acknowledgement, Abstract, Index Table, Objectives, DFD Level 0 & 1 Diagrams,
+     UML Use Case Diagram, Data Dictionary, Embedded Screenshots, Core Source Code,
+     and Test Cases.
+
+2. "Dream_Car_Store_Project_Documentation.pptx"
+   - 28-slide presentation matching the sample documentation format with College Logo,
+     Profile, Architecture, Diagrams, Portal Screenshots, and Core Code Highlights.
+
+TO STOP SERVERS:
+----------------
+- Double-click "STOP_WEBSITE.bat" when done.
+================================================================================
